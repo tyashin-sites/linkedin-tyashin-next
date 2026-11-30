@@ -156,7 +156,7 @@ export default function HowItWorksPage() {
           <ol className="mt-12 grid gap-px overflow-hidden rounded-xl border border-white/15 bg-white/15 md:grid-cols-2 lg:grid-cols-4">
             {PIPELINE.map((p, i) => (
               <li key={p.k} className="bg-ink p-6">
-                <span className="tt-num text-[0.8rem] text-[#7fd4c1]">0{i + 1}</span>
+                <span className="tt-num text-[0.8rem] text-[#8fc3e8]">0{i + 1}</span>
                 <h3 className="tt-h3 mt-3 text-white">{p.k}</h3>
                 <p className="mt-2 text-[0.95rem] text-on-ink-muted">{p.v}</p>
               </li>
