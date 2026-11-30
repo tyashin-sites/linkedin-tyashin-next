@@ -4,7 +4,7 @@
 
 /*
  * Tyashin for LinkedIn — design tokens. Light, editorial, one accent (the
- * teal of the logo). Colour values live once in layout.tsx (html:root) so a
+ * blue of the logo). Colour values live once in layout.tsx (html:root) so a
  * platform-injected brand kit can never win by order; everything else here.
  */
 :root {
@@ -20,8 +20,8 @@
     0 8px 24px -12px color-mix(in srgb, var(--brand-primary-deep) 16%, transparent);
   --shadow-hover: 0 2px 4px color-mix(in srgb, var(--brand-primary-deep) 9%, transparent),
     0 18px 40px -16px color-mix(in srgb, var(--brand-primary-deep) 26%, transparent);
-  --on-ink: #f3f7f5;
-  --on-ink-muted: #a9bdb7;
+  --on-ink: #f3f6fb;
+  --on-ink-muted: #a9b4c9;
 }
 
 @layer base {
@@ -143,10 +143,10 @@
     background: linear-gradient(90deg, var(--brand-primary), transparent);
   }
   .ink-band .eyebrow {
-    color: #7fd4c1;
+    color: #8fc3e8;
   }
   .ink-band .eyebrow::before {
-    background: linear-gradient(90deg, #7fd4c1, transparent);
+    background: linear-gradient(90deg, #8fc3e8, transparent);
   }
   .accent-word {
     font-style: italic;
@@ -184,7 +184,7 @@
     background: var(--brand-surface);
   }
   .ink-band {
-    background: radial-gradient(120% 140% at 12% 0%, #12423b 0%, var(--brand-ink) 58%);
+    background: radial-gradient(120% 140% at 12% 0%, #13285c 0%, var(--brand-ink) 58%);
     color: var(--on-ink);
   }
   .ink-band .tt-lead,
@@ -237,7 +237,7 @@
     box-shadow: none;
   }
   .ink-band .btn-primary:hover {
-    background: #e3f1ed;
+    background: #e6eefb;
   }
   .ink-band .btn-ghost {
     border-color: rgba(255, 255, 255, 0.35);
@@ -261,7 +261,7 @@
     text-decoration-color: var(--brand-primary);
   }
   .ink-band .link-arrow {
-    color: #bfe9de;
+    color: #bfd9f5;
   }
 
   /* Coming soon — ONE treatment, used everywhere. */

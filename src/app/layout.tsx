@@ -32,17 +32,18 @@ export const metadata: Metadata = {
   ...(NOINDEX ? { robots: { index: false, follow: false, googleBot: { index: false, follow: false } } } : {}),
 };
 
-export const viewport: Viewport = { themeColor: '#FAFAF6' };
+export const viewport: Viewport = { themeColor: '#F7F9FC' };
 
 /*
  * Canonical palette at html:root (specificity 0,1,1): beats any plain `:root{}`
  * brand kit the platform edge may inject, whatever the order. Plain hex only.
- * Primary = the teal of the existing logo family; spark = its amber, darkened
- * to clear AA as text.
+ * Primary = the blue of the Tyashin paper-plane logo (deep end of its
+ * gradient, AA with white text); ink = tyashin.com's ink; spark = tyashin.com's
+ * violet, darkened to clear AA as text.
  */
 const CANONICAL_BRAND_CSS = `
 html,body{background-color:var(--brand-bg)}
-html:root{--brand-bg:#FAFAF6;--brand-surface:#F0F4EF;--brand-paper:#FFFFFF;--brand-ink:#0C2622;--brand-text:#10201D;--brand-text-muted:#4E605B;--brand-primary:#0F766E;--brand-primary-deep:#0B5750;--brand-primary-tint:#E3F1EE;--brand-primary-contrast:#FFFFFF;--brand-spark:#8F5206;--brand-border:rgba(12,38,34,.14);--brand-radius-sm:6px;--brand-radius-md:10px;--brand-radius-lg:16px;--brand-radius-xl:22px}
+html:root{--brand-bg:#F7F9FC;--brand-surface:#EDF2FA;--brand-paper:#FFFFFF;--brand-ink:#06070A;--brand-text:#11131C;--brand-text-muted:#4B556B;--brand-primary:#1D4DB1;--brand-primary-deep:#153A8A;--brand-primary-tint:#E6EEFB;--brand-primary-contrast:#FFFFFF;--brand-spark:#5B3FD9;--brand-border:rgba(17,19,28,.14);--brand-radius-sm:6px;--brand-radius-md:10px;--brand-radius-lg:16px;--brand-radius-xl:22px}
 `;
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

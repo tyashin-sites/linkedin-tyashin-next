@@ -24,7 +24,7 @@ function organization(): Node {
     name: siteConfig.name,
     legalName: siteConfig.company.legalName,
     url: siteUrl('/'),
-    logo: siteUrl('/brand/logo-icon.png'),
+    logo: siteUrl('/brand/tyashin-mark-512.png'),
     email: siteConfig.contact.email,
     description: siteConfig.description,
     parentOrganization: { '@type': 'Organization', name: siteConfig.company.legalName, url: siteConfig.company.site },

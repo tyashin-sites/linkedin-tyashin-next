@@ -57,7 +57,7 @@ To move one to live, see the README ("Where things are").
 | `hello@tyashin.com` (general contact) | help address used in the product's own emails (`services/notifications.ts`) |
 | Grievance page text, response times, form and `contact@aapastech.com` | the company's grievance page on its YOM site (`yom-website-next`, `src/app/grievance`, `src/lib/grievance.ts`), with phone and address removed |
 | Grievance Officer name | `yom-website-next/src/config/legal.ts` |
-| Logo and OG image | `apps/web/public/logo-icon.svg`, `logo-icon.png`, `og-image.png` |
+| Logo, icons and OG image | The current Tyashin logo (paper-plane mark + TYASHIN wordmark) served by tyashin.com; sizes generated from it, same files as the product repo's `apps/web/public/brand/` |
 | "LinkedIn's user agreement prohibits bots and automated activity" | LinkedIn User Agreement, "Dos and Don'ts" |
 
 ## Legal text (local fallback)
