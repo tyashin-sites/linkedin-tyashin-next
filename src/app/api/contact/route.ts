@@ -54,7 +54,7 @@ export async function POST(request: Request) {
     renderedAt: Number.isFinite(renderedAt) && renderedAt > 0 ? renderedAt : undefined,
     pageUrl: request.headers.get('referer') || undefined,
     metadata: { topic },
-  });
+  }, request);
   if (!res.ok) {
     console.log(`CONTACT: platform rejected the submission (${res.status}); topic=${topic}`);
     return NextResponse.json({ ok: false, code: 'UPSTREAM', error: 'We could not send your message.' }, { status: 502 });

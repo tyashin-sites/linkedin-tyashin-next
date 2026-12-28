@@ -85,17 +85,29 @@ export async function apiGet<T>(
   }
 }
 
+/**
+ * Dispatch signs the visitor's address into this header; handing it back lets the
+ * platform count and record the visitor instead of this Worker. Pass it untouched.
+ */
+const VISITOR_HEADER = 'X-Tyashin-Visitor';
+
 /** POST JSON to the platform with the project key. Returns the upstream status + body. */
 export async function apiPost(
   path: string,
   body: unknown,
+  /** The visitor's request: its signed address goes along (see VISITOR_HEADER). */
+  visitor?: Request,
 ): Promise<{ ok: boolean; status: number; data: Record<string, unknown> }> {
   const { apiKey, configured } = tyashinEnv();
   if (!configured) return { ok: false, status: 0, data: {} };
   try {
     const res = await fetch(apiUrl(path), {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'X-API-Key': apiKey },
+      headers: {
+        'Content-Type': 'application/json',
+        'X-API-Key': apiKey,
+        [VISITOR_HEADER]: visitor?.headers.get(VISITOR_HEADER) ?? '',
+      },
       body: JSON.stringify(body),
     });
     const data = (await res.json().catch(() => ({}))) as Record<string, unknown>;

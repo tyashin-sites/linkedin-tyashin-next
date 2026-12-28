@@ -40,7 +40,7 @@ export async function POST(request: Request) {
     source: (typeof body.source === 'string' ? body.source : 'linkedin-site-footer').slice(0, 80),
     tags: ['linkedin-site'],
     metadata: { referer: request.headers.get('referer') || undefined },
-  });
+  }, request);
   if (!res.ok) {
     const upstream = res.data.error as { message?: string } | undefined;
     return NextResponse.json(
